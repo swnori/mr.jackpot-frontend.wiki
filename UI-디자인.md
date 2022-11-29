@@ -8,13 +8,8 @@
 
 나머지 사용자는 정확하고 깔끔한 정보 전달이 중요하므로 **Material Design** 적용
 
-<div>
+<img width="1148" alt="image" src="https://user-images.githubusercontent.com/42960217/204478983-f6440a1a-670c-4406-9eaf-f3fb1707e3c9.png">
 
-  <img width="242" alt="image1" src="https://user-images.githubusercontent.com/42960217/204460623-f37f4e22-201b-45f4-9dac-f1115d0ba498.png">
-
-  <img width="896" alt="image2" src="https://user-images.githubusercontent.com/42960217/204460525-0edc2306-63da-48de-b0a0-d97417de4377.png">
-
-</div>
 
 ## 외부 문서
 
